@@ -1,0 +1,5 @@
+-- AlterTable
+ALTER TABLE "Stock" ALTER COLUMN "minStockLevel" DROP NOT NULL,
+ALTER COLUMN "minStockLevel" DROP DEFAULT,
+ALTER COLUMN "reorderPoint" DROP NOT NULL,
+ALTER COLUMN "reorderPoint" DROP DEFAULT;
